@@ -24,6 +24,13 @@ O projeto tem como objetivo o desenvolvimento de um sistema voltado para a otimi
 O sistema abrange desde o cadastro do cliente e a realização da compra até a separação dos produtos no estoque, o controle de status e o processo final de retirada na loja física.
 Após efetuada a compra, o sistema identifica o pedido e seus respectivos itens, encaminha os pedidos para a fila de separação no estoque e aguarda a retirada na loja. O sistema também mantém um histórico de alterações de status do pedido, que aplica regras de cancelamento e retorno ao estoque para pedidos não retirados dentro do prazo máximo estipulado pela loja.
 
+## Diagrama MER
+<img width="1787" height="1497" alt="MER-BCD" src="https://github.com/user-attachments/assets/4bb97399-216b-4092-abf4-bdeb7f259d6c" />
+
+
+## Diagrama Modelo Relacional
+<img width="1487" height="1037" alt="BCD" src="https://github.com/user-attachments/assets/2d6d250b-d605-48a1-873f-76432b849278" />
+
 ## Como executar o projeto
 
 ### Pré-requisitos
