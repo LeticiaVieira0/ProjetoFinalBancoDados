@@ -1,9 +1,3 @@
--- =====================================================================
--- Projeto Final de Banco de Dados - Retirada de Pedidos Online (Translaser)
--- Arquivo: 02_dml.sql  |  Povoamento (INSERT), UPDATE e DELETE
--- Execute depois do 01_ddl.sql
--- =====================================================================
-
 PRAGMA foreign_keys = ON;
 
 -- ---------------------------------------------------------------------
