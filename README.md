@@ -27,9 +27,8 @@ Após efetuada a compra, o sistema identifica o pedido e seus respectivos itens,
 ## Diagrama MER
 <img width="1787" height="1497" alt="MER-BCD" src="https://github.com/user-attachments/assets/4bb97399-216b-4092-abf4-bdeb7f259d6c" />
 
-
 ## Diagrama Modelo Relacional
-<img width="1487" height="1037" alt="BCD" src="https://github.com/user-attachments/assets/2d6d250b-d605-48a1-873f-76432b849278" />
+<img width="1487" height="1172" alt="MR" src="https://github.com/user-attachments/assets/2a7ceceb-92af-432d-949c-65e06f19011f" />
 
 ## Como executar o projeto
 
