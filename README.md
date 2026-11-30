@@ -23,3 +23,30 @@
 O projeto tem como objetivo o desenvolvimento de um sistema voltado para a otimização e o controle do processo de retirada de pedidos realizados online na empresa Translaser.
 O sistema abrange desde o cadastro do cliente e a realização da compra até a separação dos produtos no estoque, o controle de status e o processo final de retirada na loja física.
 Após efetuada a compra, o sistema identifica o pedido e seus respectivos itens, encaminha os pedidos para a fila de separação no estoque e aguarda a retirada na loja. O sistema também mantém um histórico de alterações de status do pedido, que aplica regras de cancelamento e retorno ao estoque para pedidos não retirados dentro do prazo máximo estipulado pela loja.
+
+## Como executar o projeto
+
+### Pré-requisitos
+
+Antes de começar, certifique-se de que você possui o [SQLite](https://sqlitebrowser.org/) instalado.
+
+```bash
+# Verificando a versão
+sqlite3 --version
+```
+
+### Instalação e execução
+
+Clone ou baixe este repositório e, em seguida, execute os seguintes comandos no terminal:
+
+```bash
+# Acesse a pasta do projeto
+cd ProjetoFinalBancoDados
+```
+
+### Acessando a aplicação
+
+* Abra o SQLite e vá para a aba execute sql
+* Copie o arquivo 01_ddl.sql e execute. Isso vai fazer que seja criada as tabelas.
+* Copie o arquivo 02_dml.sql e execute. Esse arquivo possui os dados fictios para poder fazer as consultas.
+* Copie o arquivo 03_consultas.sql e execute. Após isso deve mostrar todas as consultas feitas.
