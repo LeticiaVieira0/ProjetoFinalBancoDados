@@ -18,6 +18,7 @@
 8. Toda retirada é registrada com data e hora
 9. Cada mudança de status no pedido é registrada com data, hora e o funcionário responsável pela alteração
 10. Pedidos não retirados em até 20 dias são cancelados e os itens voltam ao estoque
+11. O pagamento do pedido é registrado com a data e a forma de pagamento
     
 ## Relatorio:
 O projeto tem como objetivo o desenvolvimento de um sistema voltado para a otimização e o controle do processo de retirada de pedidos realizados online na empresa Translaser.
